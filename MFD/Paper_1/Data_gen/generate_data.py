@@ -1,5 +1,5 @@
-from react_diffu import solve_react_diffu
-from evolution_plot import evolution_plot
+from MFD.Paper_1.Data_gen.react_diffu import solve_react_diffu
+from MFD.Paper_1.evolution_plot import evolution_plot
 from numpy import linspace, hstack, save, load
 
 mu_values = linspace(0.5, 1.5, 10)

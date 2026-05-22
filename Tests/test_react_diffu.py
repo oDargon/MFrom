@@ -1,4 +1,4 @@
-from react_diffu import solve_react_diffu
+from MFD.Paper_1.Data_gen.react_diffu import solve_react_diffu
 from evolution_plot import evolution_plot
 from numpy import save
 

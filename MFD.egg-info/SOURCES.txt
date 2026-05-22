@@ -4,6 +4,7 @@ MFD.egg-info/PKG-INFO
 MFD.egg-info/SOURCES.txt
 MFD.egg-info/dependency_links.txt
 MFD.egg-info/top_level.txt
+MFD/Density_1/Data_gen/load_density.py
 MFD/DzV/__init__.py
 MFD/DzV/atom_data.py
 MFD/DzV/constants.py
@@ -14,3 +15,9 @@ MFD/DzV/lus_import.py
 MFD/DzV/lus_ploter.py
 MFD/DzV/molecule_map_gen.py
 MFD/Multy/__init__.py
+MFD/Multy/lstm.py
+MFD/Multy/pod.py
+MFD/Paper_1/Data_gen/generate_data.py
+MFD/Paper_1/Data_gen/react_diffu.py
+MFD/Paper_1/Data_gen/train_lstm.py
+MFD/Paper_1/Ploting/evolution_plot.py
