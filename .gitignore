@@ -162,6 +162,7 @@ cython_debug/
 
 # Lus files
 *.lus
+*.pdf
 
 # General model/data artifacts (optional — uncomment as needed)
 # *.pt
